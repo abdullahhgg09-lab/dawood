@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Products</title>
+  <link rel="icon" href="aryan.png">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:28px}
+    .card{background:#fff;padding:12px;border-radius:12px;box-shadow:0 8px 24px rgba(10,10,10,0.04);text-align:center}
+    .card h4{margin:10px 0 6px}
+    .price{color:#6b7280;font-weight:700}
+    @media (max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:640px){.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header style="padding:18px;border-bottom:1px solid #eee;display:flex;align-items:center;justify-content:space-between">
+    <div style="display:flex;align-items:center;gap:12px"><img src="aryan.png" alt="logo" style="height:54px"><strong>Products gallery</strong></div>
+    <nav style="display:flex;gap:16px">
+      <a href="index.html" style="color:#6b7280;text-decoration:none">Home</a>
+      <a href="products.html" style="color:#6b7280;text-decoration:none;font-weight:600">Products</a>
+      <a href="pricing.html" style="color:#6b7280;text-decoration:none">Pricing</a>
+      <a href="learn.html" style="color:#6b7280;text-decoration:none">Learn</a>
+      <a href="conatct.html" style="color:#6b7280;text-decoration:none">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section style="padding:18px;">
+      <h2 style="margin:0 0 12px">All Products</h2>
+      <div class="grid">
+        <!-- 22 product cards -->
+
+  <div class="card fixed-dim"><img class="igs igs-md rounded-lg" src="shopify.avif" alt="product 1"   style="display: f;"><h4>LOGOS</h4><div class="price">$9.00</div></div>
+  <div class="card fixed-dim"><img class="igs igs-md rounded-lg" src="82c10b159102333.63983e39abc97.jpg" alt="product 2"><h4>First page</h4><div class="price">$12.00</div></div>
+  <div class="card fixed-dim"><img class="igs igs-md rounded-lg" src="aryan.png" alt="product 3"><h4>poster</h4><div class="price">$19.00</div></div>
+  <div class="card fixed-dim"><img class="igs igs-md rounded-lg" src="rolex.webp" alt="product 4"><h4>Rolex submariner</h4><div class="price">$29.00</div></div>
+
+        <div class="card"><img class="igs igs-md rounded-lg" src="i.webp" alt="product 5"><h4>Girls bage pant</h4><div class="price">$14.00</div></div>
+        <div class="card"><img class="igs igs-md rounded-lg" src="2.webp" alt="product 6"><h4>Girls black bage pant</h4><div class="price">$22.00</div></div>
+        <div class="card"><img class="igs igs-md rounded-lg" src="3.webp" alt="product 7"><h4>cargo trouser men's</h4><div class="price">$8.00</div></div>
+        <div class="card"><img class="igs igs-md rounded-lg" src="4.webp" alt="product 8"><h4>Gurka pants for men's</h4><div class="price">$17.00</div></div>
+
+        <div class="card"><img class="igs igs-md rounded-lg" src="5.webp" alt="product 9"><h4>Bage pants for men's</h4><div class="price">$11.00</div></div>
+        <div class="card"><img class="igs igs-md rounded-lg" src="6.webp" alt="product 10"><h4>Apple earpod</h4><div class="price">$12.00</div></div>
+        <div class="card"><img class="igs igs-md rounded-lg" src="7.webp" alt="product 11"><h4>Led earpods</h4><div class="price">$10.00</div></div>
+        <div class="card"><img class="igs igs-md rounded-lg" src="8.webp" alt="product 12"><h4>cargo hoddies</h4><div class="price">$6.00</div></div>
+
+        <div class="card"><img class="igs igs-md rounded-lg" src="9.webp" alt="product 13"><h4>Dark blue hoddies</h4><div class="price">$19.00</div></div>
+        <div class="card"><img class="igs igs-md rounded-lg" src="10.webp" alt="product 14"><h4>Dark red hoddies</h4><div class="price">$18.00</div></div>
+        <div class="card"><img class="igs igs-md rounded-lg" src="11.webp" alt="product 15"><h4>Levie's gray </h4><div class="price">$19.00</div></div>
+        <div class="card"><img class="igs igs-md rounded-lg" src="12.webp" alt="product 16"><h4>Levie's turquoise blue </h4><div class="price">$29.00</div></div>
+
+        <div class="card"><img class="igs igs-md rounded-lg" src="13.webp" alt="product 17"><h4> levie's Oliv green hoodie</h4><div class="price">$14.00</div></div>
+        <div class="card"><img class="igs igs-md rounded-lg" src="14.webp" alt="product 18"><h4>Addidas navy blue shoes </h4><div class="price">$22.00</div></div>
+        <div class="card"><img class="igs igs-md rounded-lg" src="15.webp" alt="product 19"><h4>Addidas sambha</h4><div class="price">$80.00</div></div>
+        <div class="card"><img class="igs igs-md rounded-lg" src="16.webp" alt="product 20"><h4>Nike Ear </h4><div class="price">$70.00</div></div>
+
+        <div class="card"><img class="igs igs-md rounded-lg" src="17.webp" alt="product 21"><h4>Nike snekars</h4><div class="price">$110.00</div></div>
+        <div class="card"><img class="igs igs-md rounded-lg" src="18.webp" alt="product 22"><h4>Nike shoes </h4><div class="price">$166.00</div></div>
+
+      </div>
+    </section>
+  </main>
+</body>
+</html>

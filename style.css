@@ -1,0 +1,122 @@
+/* sensible default for all images */
+img{
+    max-width:100%;
+    height:auto;
+    display:block;
+    border-radius:6px;
+}
+
+/* utility classes for images */
+.img-shadow{box-shadow:0 8px 24px rgba(10,10,10,0.08)}
+.img-circle{border-radius:9999px;overflow:hidden}
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.hero{
+    position: relative;
+    height: 100vh;
+    background-image: url('82c10b159102333.63983e39abc97.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.overlay{
+    
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    /* dark overlay  */
+}
+.content{
+    position: relative;
+    color: white;
+    text-align: center;
+    z-index: 2;
+}
+.content h1{
+    
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+.content p{
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+.btn{
+    padding: 10px 20px;
+    font-size: 1rem;
+    border: none;
+    background-color: #5c6ac4;
+    color: white;
+
+    cursor: pointer;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Shopify-like video card styles */
+.video-card{ 
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.03));
+    padding: 12px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(10,10,10,0.12);
+}
+
+.shopify-video{
+    width: 300%;
+    height: 360px; /* default desktop height */
+    border-radius: 12px;
+    object-fit: cover; /* crop to fill like Shopify hero images */
+    display: block;
+    background: #000;
+}
+
+/* Larger hero-like video */
+.shopify-hero {
+    height: 420px;
+    border-radius: 18px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px){
+    .shopify-video{ height: 220px; }
+    .shopify-hero{ height: 300px; }
+}
+@media (max-width: 480px){
+    .shopify-video{ height: 160px; }
+    .shopify-hero{ height: 200px; }
+}
+
+/* Image sizing helpers for product images (use class="igs igs-md") */
+img.igs{
+    width: 100%;
+    height: auto; /* fallback when no size variant applied */
+    display: block;
+    object-fit: cover;
+}
+.igs-sm{ height: 120px; }
+.igs-md{ height: 180px; }
+.igs-lg{ height: 240px; }
+
+@media (max-width: 900px){
+    .igs-md{ height: 140px; }
+    .igs-lg{ height: 200px; }
+}
+@media (max-width: 480px){
+    .igs-sm{ height: 100px; }
+    .igs-md{ height: 120px; }
+    .igs-lg{ height: 160px; }
+}
+
+/* helper to give a card a fixed size (overrides responsive grid) */
+.fixed-dim{ width:100%; max-width:320px; height:360px; display:flex;flex-direction:column; align-items:center; justify-content:flex-start; }
+.fixed-dim img.igs{ height:220px; width:100%; }
